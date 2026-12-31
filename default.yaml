@@ -20,13 +20,11 @@ switcher:
     - Control+Shift+grave
     - F4
   save_options:
-    - full_shape
     - ascii_punct
-    - simplification
+    - traditionalization
+    - emoji
+    - full_shape
     - extended_charset
-    - zh_hant
-    - zh_hans
-    - zh_hant_tw
   fold_options: true
   abbreviate_options: true
   option_list_separator: '／'
